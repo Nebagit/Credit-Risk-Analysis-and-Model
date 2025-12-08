@@ -124,10 +124,8 @@ But it's important to note:
 * ⚙️ Machine learning pipeline development
 * 📦 Deployment with FastAPI, Docker, GitHub Actions
 * 📊 Experiment tracking with MLflow
-* 🔍 CI/CD, unit testing, logging, and more!
-
 ---
 
 ## ✍️ Author
 
-Nebiyu Tefera
+Nebiyu Tefera 
